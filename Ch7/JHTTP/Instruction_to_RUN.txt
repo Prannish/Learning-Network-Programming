@@ -1,0 +1,17 @@
+Steps to Run
+
+1. Save both files in the same folder.:
+    
+-JHTTP.java
+    
+-RequestProcessor.java
+   
+
+
+2.Compile both at once: javac JHTTP.java RequestProcessor.java
+
+
+
+3. Run the server: java JHTTP /path/to/your/files 8080, 
+e.g.
+    java JHTTP ./public_html 8080

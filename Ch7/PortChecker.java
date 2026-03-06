@@ -1,0 +1,17 @@
+import java.io.*;
+import java.net.*;
+
+public class PortChecker {
+
+    public static void main(String[] args) {
+
+        for (int port = 1; port <= 65535; port++) {
+            try {
+                // checks server running on the port
+                ServerSocket server = new ServerSocket(port);
+            } catch (IOException ex) {
+                System.out.println("There is a server on port " + port + ".");
+            }
+        }
+    }
+}

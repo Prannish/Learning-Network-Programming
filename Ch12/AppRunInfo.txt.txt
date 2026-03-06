@@ -1,0 +1,19 @@
+Running the Application
+
+	1.Start the RMI registry: 
+	Open a new terminal and start the RMI registry.
+	>rmiregistry
+
+
+	2.Compile all the .java files.
+	>javac *.java
+
+3.Run the server: 
+	In another terminal, start the server:
+	>
+java ServerRMI
+	
+4.Run the client: In another terminal, start the client.
+
+
+	>java ClientRMI

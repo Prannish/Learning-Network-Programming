@@ -1,0 +1,8 @@
+Step1: compile
+	javac SingleFileHTTPServerDemo.java
+
+step2:Run server
+	java SingleFileHTTPServer index.html
+
+step3: Access in browser
+	http://localhost:8000
